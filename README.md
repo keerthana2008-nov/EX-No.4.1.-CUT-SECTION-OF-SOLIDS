@@ -11,38 +11,44 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. Open a new file and choose the top plane. 
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+2. Draw a circle of 50mm and another circle with 30mm nearer to it with a dimension of 35mm from the centre circle
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+<img width="475" height="851" alt="Screenshot 2026-11-13 182359" src="https://github.com/user-attachments/assets/2dcb63bf-26a9-4fb7-9546-dd83a6e50e98" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+3. Join these circles with a line and mirror it to the other side by drawing a circle in the middle.
+ 
+4. Trim the unwanted portions and draw two circles on the same axis with 12mm
 
-5.	Use inspect feature to measure the dimensions of sketch.
+<img width="202" height="251" alt="Screenshot 2026-10-23 235311" src="https://github.com/user-attachments/assets/fb1b7be9-7774-416d-936a-a69fb3e956fe" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
+5. Click finish sketch and extrude it with 10mm and then draw a circle again with 50mm on the same place and extrude it with 28mm
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+<img width="270" height="276" alt="Screenshot 2026-11-13 182833" src="https://github.com/user-attachments/assets/9fbc29a5-ed28-4b2d-8b18-14ad89436b66" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
+6. Then draw a 20mm circle and extrude it down till the down and again draw a circle of 30mm and extrude it down with -10mm.
+ 
+7. Select the right  plane and draw a circle with 6mm and the dimension as 12mm from the top till the centre of the circle. 
 
-7.Use extrude option to convert 3D model from sketch
+8. And then extrude in backward to make a hole. Now the diagram gets completed
 
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
+<img width="272" height="811" alt="Screenshot 2026-11-13 183244" src="https://github.com/user-attachments/assets/542c72d7-2f69-4c09-a09a-9671b4155766" />
 
-8.Use revolve option to convert 2D to 3D.
+9. Select design and click from drawing which is from drawing menu. Now project the drawing by using selection set. 
 
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
+10. Save the diagram , designs  and export it with a name
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
+## SKETCHES:
+
+<img width="968" height="701" alt="Screenshot 2026-11-17 120128" src="https://github.com/user-attachments/assets/06f09750-0309-461b-a5f2-a5d60baf6aa7" />
 
 ## OUTPUT:
 
+<img width="1022" height="727" alt="Screenshot 2026-11-30 185049" src="https://github.com/user-attachments/assets/ad1c752e-6c15-49fb-9be3-e15339d4c180" />
+
+
 ## RESULT:
 
-Thus, the cut section for solid model is created.
+Thus the cut section of solid model is created.
 
